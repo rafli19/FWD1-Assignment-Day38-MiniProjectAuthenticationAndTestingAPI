@@ -1,0 +1,21 @@
+1. Jalankan MySQL untuk mengakses database (disini aku pakai XAMPP).
+
+2. Aku membuat project Laravel baru yang nama projectnya diStreaming dengan cara mengetik command di powershell "composer create-project Laravel/Laravel diStreaming". Setelah project diStreaming sudah berhasil dibuat, aku masuk ke folder diStreaming dengan cara mengetik command "cd diStreaming" di powershell.
+
+3. Lalu aku menjalankan command "php artisan serve" untuk menjalankan servernya.
+
+4. Setelah membuat project diStreaming, aku mengkoneksikan database diStreaming yang sebelumnya sudah aku buat dengan cara mengedit file ".env". Aku mengubah bagian berikut:
+DB_CONNECTION=sqlite
+#DB_HOST=127.0.0.1
+#DB_PORT=3306
+#DB_DATABASE=laravel
+#DB_USERNAME=root
+#DB_PASSWORD=
+
+menjadi seperti berikut:
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=diStreaming
+DB_USERNAME=root
+DB_PASSWORD=
